@@ -1,0 +1,16 @@
+rasterio
+geopandas
+pystac-client
+planetary-computer
+segmentation-models-pytorch
+torch
+torchvision
+scikit-image
+numpy
+Pillow
+google-generativeai
+osmnx
+requests
+scipy
+scikit-learn
+shapely
